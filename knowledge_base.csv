@@ -1,0 +1,12 @@
+Parameter,introvert,extrovert,ambivert
+duration_short,0.6,0.2,0.3
+duration_medium,0.3,0.4,0.4
+duration_long,0.1,0.4,0.3
+depth_surface,0.7,0.1,0.3
+depth_medium,0.2,0.3,0.4
+depth_deep,0.1,0.6,0.3
+charisma,0.2,0.6,0.4
+humor,0.1,0.5,0.3
+empathy,0.6,0.2,0.4
+active_listening,0.5,0.4,0.4
+novelty_seeking,0.3,0.7,0.5
